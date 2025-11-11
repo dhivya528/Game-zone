@@ -1,0 +1,63 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: lightgray;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: white;
+  width: 500px;
+  height: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px gray;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: darkviolet;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: dimgray;
+  margin-bottom: 30px;
+}
+
+button {
+  background-color: purple;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background-color: darkmagenta;
+}
+
+.color-box {
+  width: 250px;
+  height: 250px;
+  margin: 0 auto 30px;
+  border-radius: 15px;
+  background-color: lightblue;
+  box-shadow: 0 0 10px gray;
+}
+
+.back-btn {
+  margin-top: 20px;
+  display: inline-block;
+  background-color: darkblue;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+.back-btn:hover {
+  background-color: navy;
+}

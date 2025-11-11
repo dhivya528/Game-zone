@@ -1,0 +1,83 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, lightblue, lightpink);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.container {
+  background-color: white;
+  width: 700px;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: purple;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: gray;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+/* ✅ Card Layout Section */
+.game-cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap; /* for smaller screens */
+}
+
+/* ✅ Each Card Style */
+.card {
+  background-color: lavender;
+  border-radius: 20px;
+  width: 260px;
+  height: 220px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* ✅ Play Button */
+.play {
+  display: inline-block;
+  margin-top: 15px;
+  background-color: purple;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: background-color 0.2s;
+}
+
+.play:hover {
+  background-color: darkmagenta;
+}
+
+/* ✅ Responsive for small screens */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 30px;
+  }
+
+  .card {
+    width: 90%;
+    height: auto;
+  }
+}
